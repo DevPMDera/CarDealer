@@ -16,7 +16,8 @@
   --black-color2: #1D1D1D;
   --title-color: #13141A;
   --text-color: #5E5E5E;
-  --primary-color1: #46D993;
+  /**--primary-color1: #46D993;**/
+  --primary-color1: #200073;
 }
 
 /*================================================
